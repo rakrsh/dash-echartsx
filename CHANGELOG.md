@@ -4,6 +4,18 @@ Notable changes for each release are recorded here.
 
 ## Unreleased
 
+## 0.2.2 - 2026-12-05
+
+### Changed
+
+- Raise the minimum supported Python version from 3.10 to 3.11.5.
+- Update Node.js and Python development dependencies.
+
+### Fixed
+
+- Keep versioned documentation builds compatible with Sphinx 8 and
+  `sphinx-multiversion`.
+
 ## 0.2.1 - 2026-10-31
 
 ### Added
