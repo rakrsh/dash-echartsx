@@ -31,7 +31,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "globals": "^17.14.0",
     "husky": "^9.1.0",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "prettier": "^3.10.1",
     "react-docgen": "^7.0.0",
     "typescript": "^5.5.0",
