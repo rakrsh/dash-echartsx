@@ -594,7 +594,7 @@ testing = [
 
 [[package]]
 name = "dash-echartsx"
-version = "0.2.2"
+version = "0.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "dash" },
@@ -667,7 +667,7 @@ docs = [
     { name = "furo", marker = "python_full_version >= '3.13'", specifier = ">=2024.8.6" },
     { name = "sphinx", marker = "python_full_version >= '3.13'", specifier = ">=9.2,<10" },
     { name = "sphinx-copybutton", marker = "python_full_version >= '3.13'", specifier = ">=0.5.2" },
-    { name = "sphinx-multiversion", marker = "python_full_version >= '3.13'", specifier = ">=0.2.4" },
+    { name = "sphinx-multiversion", marker = "python_full_version >= '3.13'", git = "https://github.com/sphinx-contrib/multiversion?rev=450b00deb621ac24f6cc110961ded4c48d35ba5f" },
 ]
 lint = [
     { name = "black", specifier = ">=25" },
@@ -2088,15 +2088,10 @@ wheels = [
 
 [[package]]
 name = "sphinx-multiversion"
-version = "0.2.4"
-source = { registry = "https://pypi.org/simple" }
+version = "0.2.5"
+source = { git = "https://github.com/sphinx-contrib/multiversion?rev=450b00deb621ac24f6cc110961ded4c48d35ba5f#450b00deb621ac24f6cc110961ded4c48d35ba5f" }
 dependencies = [
     { name = "sphinx", marker = "python_full_version >= '3.13'" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/10/25231164a97a9016bdc73a3530af8f4a6846bdc564af1460af2ff3e59a50/sphinx-multiversion-0.2.4.tar.gz", hash = "sha256:5cd1ca9ecb5eed63cb8d6ce5e9c438ca13af4fa98e7eb6f376be541dd4990bcb", size = 7024, upload-time = "2020-08-12T15:48:20.566Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/51/203bb30b3ce76373237288e92cb71fb66f80ee380473f36bfe8a9d299c5d/sphinx_multiversion-0.2.4-py2.py3-none-any.whl", hash = "sha256:5c38d5ce785a335d8c8d768b46509bd66bfb9c6252b93b700ca8c05317f207d6", size = 9597, upload-time = "2024-10-03T21:45:52.754Z" },
-    { url = "https://files.pythonhosted.org/packages/05/ad/4989e6be165805694e93d09bc57425aa1368273b7de4fe3083fe4310803a/sphinx_multiversion-0.2.4-py3-none-any.whl", hash = "sha256:dec29f2a5890ad68157a790112edc0eb63140e70f9df0a363743c6258fbeb478", size = 9642, upload-time = "2020-08-12T15:48:19.649Z" },
 ]
 
 [[package]]
