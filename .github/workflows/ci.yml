@@ -56,7 +56,14 @@ jobs:
         run: |
           uv run ruff check .
           uv run black --check dash_echartsx tests scripts
-          uv run pytest
+
+      - name: Python tests (3.10 unit tests)
+        if: matrix.python-version == '3.10'
+        run: uv run pytest -m "not integration and not webgl"
+
+      - name: Python tests (browser integration)
+        if: matrix.python-version != '3.10'
+        run: uv run pytest
 
   distributions:
     name: Build distributions (${{ matrix.os }}, Python ${{ matrix.python-version }})
