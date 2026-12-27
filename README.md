@@ -2,7 +2,9 @@
 
 A high-performance, developer-friendly Python wrapper for Apache ECharts 5.6+ and 6 in Plotly Dash.
 
-[![Static Gallery](https://img.shields.io/badge/Static%20Gallery-Hugging%20Face%20Spaces-yellow?logo=huggingface)](https://huggingface.co/spaces/ravikrsh/Dash-App-Gallery)
+[![PyPI](https://img.shields.io/pypi/v/dash-echartsx.svg)](https://pypi.org/project/dash-echartsx/)
+[![PyPI Downloads](https://img.shields.io/pypi/dm/dash-echartsx.svg)](https://pypi.org/project/dash-echartsx/)
+[![CI](https://github.com/rakrsh/dash-echartsx/actions/workflows/ci.yml/badge.svg)](https://github.com/rakrsh/dash-echartsx/actions/workflows/ci.yml)
 
 ## Interactive demo gallery
 
