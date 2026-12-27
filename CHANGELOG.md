@@ -4,6 +4,14 @@ Notable changes for each release are recorded here.
 
 ## Unreleased
 
+### Changed
+
+- Add Python 3.10 support and testing.
+
+### Security
+
+- Pin deployment and license-audit tools to exact releases.
+
 ## 0.2.2 - 2026-12-05
 
 ### Changed
