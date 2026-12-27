@@ -40,8 +40,10 @@ announcement copy are collected in the
 
 The package requires Python 3.10 or newer. CI tests Python 3.10 through 3.15
 on Ubuntu and Windows, and builds wheel and source distributions for each
-matrix combination. Pull request runs upload those distributions as GitHub
-Actions artifacts for inspection before release.
+matrix combination. Python 3.10 runs unit tests; browser integration tests run
+on Python 3.11.5 through 3.15. Documentation builds use Python 3.13 or newer.
+Pull request runs upload distributions as GitHub Actions artifacts for
+inspection before release.
 
 ## Python typing and IDE support
 

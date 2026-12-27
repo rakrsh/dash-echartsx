@@ -34,8 +34,10 @@ uv run pytest
 The shared Selenium configuration is in `tests/conftest.py`: it installs a
 matching ChromeDriver, enables headless mode when `CI` is set, and configures
 Linux WebGL/SwiftShader. The CI matrix tests Python 3.10–3.15 with supported
-ECharts versions on Ubuntu and Windows. Use the standard `uv run
-pytest` command; set `CI=true` to reproduce headless CI behavior locally.
+ECharts versions on Ubuntu and Windows. Python 3.10 runs unit tests; browser
+integration tests run on Python 3.11.5+. Documentation builds use Python 3.13+
+for the patched docs toolchain. Use `uv run pytest` on Python 3.11.5+; set
+`CI=true` to reproduce headless CI behavior locally.
 
 ## Skills
 

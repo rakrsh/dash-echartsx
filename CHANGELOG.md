@@ -11,6 +11,7 @@ Notable changes for each release are recorded here.
 ### Security
 
 - Pin deployment and license-audit tools to exact releases.
+- Use patched Soup Sieve for browser tests and patched Docutils for docs builds.
 
 ## 0.2.2 - 2026-12-05
 

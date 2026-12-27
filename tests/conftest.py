@@ -1,6 +1,7 @@
 import os
 import sys
 
+import pytest
 from selenium.webdriver.chrome.options import Options as ChromeOptions
 from selenium.webdriver.firefox.options import Options as FirefoxOptions
 
@@ -22,6 +23,7 @@ def pytest_configure(config):
         config.option.headless = True
 
 
+@pytest.hookimpl(optionalhook=True)
 def pytest_setup_options():
     if not sys.platform.startswith("linux"):
         return None
