@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dash-echartsx"
-version = "0.2.2"
+version = "0.3.0"
 description = "Apache ECharts components for Plotly Dash"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -62,3 +62,6 @@ extend-exclude = '(?x)(/DashEChartsX\.py|/_imports_\.py)$'
 
 [tool.hatch.build.targets.wheel]
 packages = ["dash_echartsx"]
+
+[tool.uv.sources]
+sphinx-multiversion = { git = "https://github.com/sphinx-contrib/multiversion", rev = "450b00deb621ac24f6cc110961ded4c48d35ba5f" }

@@ -2,7 +2,7 @@ from .binary import BinaryDataStore
 from .DashEChartsX import DashEChartsX
 from .utils import register_theme
 
-__version__ = "0.2.2"
+__version__ = "0.3.0"
 
 _js_dist = [
     {

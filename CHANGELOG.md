@@ -4,6 +4,8 @@ Notable changes for each release are recorded here.
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-27
+
 ### Changed
 
 - Add Python 3.10 support and testing.
@@ -12,6 +14,10 @@ Notable changes for each release are recorded here.
 
 - Pin deployment and license-audit tools to exact releases.
 - Use patched Soup Sieve for browser tests and patched Docutils for docs builds.
+
+### Fixed
+
+- Restore versioned documentation builds with Sphinx 9.
 
 ## 0.2.2 - 2026-12-05
 
